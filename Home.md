@@ -1,0 +1,1 @@
+Weatherman is a small mod that adds a GUI widget giving you the forecast in your Minecraft world!
